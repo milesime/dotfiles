@@ -3,7 +3,6 @@ brew "eza"
 brew "fish"
 brew "gh"
 brew "git"
-brew "mas"
 brew "mise"
 
 cask "affinity"
@@ -12,5 +11,3 @@ cask "netnewswire"
 cask "vorssaint"
 cask "whatsapp"
 cask "zed"
-
-mas "Wipr", id: 1662217862
