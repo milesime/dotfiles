@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 On macOS, please install Xcode Command Line Tools:
 
@@ -6,7 +6,7 @@ On macOS, please install Xcode Command Line Tools:
 xcode-select --install
 ```
 
-# Set up
+## Set up
 
 ```shell
 sh -c "$(curl -fsSL https://get.chezmoi.io/lb)" -- init --apply milesime
