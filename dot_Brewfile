@@ -1,0 +1,16 @@
+brew "chezmoi"
+brew "eza"
+brew "fish"
+brew "gh"
+brew "git"
+brew "mas"
+brew "mise"
+
+cask "affinity"
+cask "font-jetbrains-mono-nerd-font"
+cask "netnewswire"
+cask "vorssaint"
+cask "whatsapp"
+cask "zed"
+
+mas "Wipr", id: 1662217862

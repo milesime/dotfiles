@@ -1,0 +1,41 @@
+{
+  "auto_install_extensions": {
+    "catppuccin": true,
+    "git-firefly": true,
+    "ocaml": true,
+    "oxc": true,
+    "tombi": true,
+    "toml": true,
+    "typst": true,
+    "zig": true
+  },
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "colorize_brackets": true,
+  "completion_menu_item_kind": "symbol",
+  "edit_predictions": {
+    "allow_data_collection": "no"
+  },
+  "format_on_save": "on",
+  "project_panel": {
+    "hide_root": true
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "tabs": {
+    "file_icons": true,
+    "show_diagnostics": "all"
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "theme": {
+    "dark": "Catppuccin Mocha",
+    "light": "Catppuccin Latte"
+  },
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false
+  }
+}

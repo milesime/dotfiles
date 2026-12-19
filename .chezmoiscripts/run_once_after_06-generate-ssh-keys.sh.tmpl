@@ -1,0 +1,7 @@
+#!{{ lookPath "bash" }}
+
+set -euo pipefail
+
+if [[ ! -f "${HOME}/.ssh/id_github" ]]; then
+    ssh-keygen -t ecdsa -b 384 -C "213074881+milesime@users.noreply.github.com" -f "${HOME}/.ssh/id_github" -N ""
+fi
