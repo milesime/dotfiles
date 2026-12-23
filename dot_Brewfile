@@ -7,7 +7,7 @@ brew "mise"
 
 cask "affinity"
 cask "font-jetbrains-mono-nerd-font"
+cask "mos"
 cask "netnewswire"
-cask "vorssaint"
 cask "whatsapp"
 cask "zed"
